@@ -11,7 +11,7 @@
     --color-primary: #2798F5;
     --color-secondary: #2AA2BD;
     --color-accent: #421C66;
-    --color-background: #f9f9f9;
+    --color-background: #EDA674;
     --color-white: #ffffff;
     --color-text: #421C66;
     --color-text-light: #6b7280;
@@ -140,7 +140,7 @@ body {
     display: flex;
     align-items: center;
     padding-top: 70px;
-    background: linear-gradient(135deg, var(--color-background) 0%, #f0f8ff 100%);
+    background: linear-gradient(135deg, var(--color-background) 0%, #f4c2a1 100%);
     position: relative;
     overflow: hidden;
 }
@@ -313,7 +313,8 @@ body {
 /* ===== SECCIÓN EXPERIENCIA ===== */
 .experience {
     padding: var(--spacing-xxl) 0;
-    background: var(--color-white);
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
 }
 
 .section-header {
@@ -440,7 +441,7 @@ body {
 /* ===== SECCIÓN CONTACTO ===== */
 .contact {
     padding: var(--spacing-xxl) 0;
-    background: linear-gradient(135deg, var(--color-background) 0%, #f0f8ff 100%);
+    background: linear-gradient(135deg, var(--color-background) 0%, #f4c2a1 100%);
 }
 
 .contact-content {
@@ -845,7 +846,7 @@ body {
     min-width: 100%;
     position: relative;
     overflow: hidden;
-    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.85) 100%);
     padding: var(--spacing-lg);
 }
 
@@ -861,7 +862,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: var(--color-white);
+    background: rgba(255, 255, 255, 0.98);
     border-radius: 20px;
     padding: var(--spacing-lg);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
